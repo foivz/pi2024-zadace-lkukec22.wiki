@@ -104,11 +104,107 @@ U ovom poglavlju ćemo vizualizirati način interakcije korisnika s VaraždinBus
 
 ## Općeniti opis
 ### Perspektiva proizvoda
+Kontekst i integracija:
+
+Sustav VaraždinBus neće biti izolirano softversko rješenje, već će se integrirati s nizom drugih sustava, softvera i hardvera:
+
+Interni sustavi:
+* Sustav za upravljanje financijama
+* Sustav za upravljanje ljudskim resursima
+* Sustav za nadzor kamera
+Eksterni sustavi:
+* Platforme za online plaćanje
+* Sustavi za planiranje ruta
+* Javni API-ji za geolokaciju i prometne informacije
+Hardver:
+* GPS prijemnici u autobusima
+* Kiosci na autobusnim stanicama
+* Validatori karata u autobusima
+* Mobilni telefoni putnika
+Odnos s nadređenim sustavom:
+
+Sustav VaraždinBus se ne smatra dijelom većeg sustava, već će funkcionirati kao samostalno rješenje. Ipak, integracija s internim sustavima će biti potrebna za funkcionalnost poput:
+
+* Dohvaćanje podataka o zaposlenicima
+* Upravljanje financijama vezanim za prodaju karata
+* Integracija s nadzornim kamerama u autobusima
+Vanjski sustavi i softver:
+
+Za funkcioniranje, VaraždinBus će se oslanjati na sljedeće vanjske sustave i softver:
+
+* DMBS: PostgreSQL baza podataka za pohranu svih podataka sustava
+* Operacijski sustav: Linux server za hosting sustava
+* Web server: Apache za servisiranje web sučelja
+* Web servisi: REST API za integraciju s mobilnom aplikacijom i kioscima
+* Platforme za online plaćanje: Integracija s popularnim platformama za online kupnju karata
+* API-ji: Google Maps API za prikaz karata i ruta, OpenWeather API za meteorološke informacije
+Sučelja s hardverom:
+
+* GPS prijemnici: Primanje podataka o lokaciji autobusa u realnom vremenu
+* Kiosci: Interakcija s kioscima za prikaz informacija i kupnju karata
+* Validatori karata: Provjera valjanosti karata u autobusima
+* Mobilni telefoni: Komunikacija s mobilnom aplikacijom putem interneta
+
 ### Funkcije proizvoda
+VaraždinBus mora imati sljedeće funkcije:
+* Prikaz informacija o linijama i voznom redu
+* Unos i ažuriranje podataka o voznom parku
+* Izrada izvješća o prodaji karata
+* Prikaz statističkih podataka o korištenju sustava
+* Sustav mora omogućiti online kupnju karata
+* Sustav mora omogućiti validaciju karata u autobusima
+* Sustav mora pratiti lokaciju autobusa u realnom vremenu
+* Sustav mora biti siguran i zaštićivati ​​podatke o putnicima i zaposlenicima
+
 ### Karakteristike korisnika
+VaraždinBus: Različiti korisnici, različite uloge
+Korisnici VaraždinBus sustava mogu se podijeliti u tri ključne grupe: vozači autobusa, tehničko osoblje i putnici. Svaka grupa ima svoje specifične uloge i dozvole u sustavu.
+
+Vozači autobusa su oni koji su zaduženi za siguran i efikasan prijevoz putnika. Oni moraju posjedovati valjanu vozačku dozvolu, iskustvo vožnje autobusa i dobro poznavanje linija i voznog reda. Njihove dozvole uključuju praćenje lokacije autobusa, upravljanje vozilom i osvrt na kamere.
+
+Tehničko osoblje je odgovorno za održavanje autobusa i IT sustava. To uključuje mehaničare, elektrotehničare i IT stručnjake. Njihove dozvole variraju ovisno o specifičnoj ulozi, ali u pravilu uključuju servisiranje sustava, ažuriranje podataka i integraciju s vanjskim sustavima.
+
+Putnici su korisnici usluge prijevoza. Oni mogu biti redoviti putnici koji koriste VaraždinBus na dnevnoj bazi, ili privremeni putnici koji koriste uslugu povremeno. Njihove dozvole su ograničene na pregled informacija o linijama, voznom redu i kupnju karata.
+
+Osim ovih ključnih grupa, postoje i posebne grupe korisnika koje se moraju uzeti u obzir, kao što su umirovljenici i osobe s invaliditetom. Njihove potrebe i ograničenja moraju se pažljivo razmotriti u dizajnu i funkcionalnosti sustava.
+
 ### Ograničenja
+1. Zakonski i korporativni propisi i regulative:
+
+* GDPR: Sustav mora biti u skladu s GDPR propisima koji se odnose na zaštitu osobnih podataka putnika i zaposlenika. To uključuje prikupljanje, pohranu i obradu podataka na siguran i transparentan način.
+* Fiskalizacija: Sustav mora biti fiskaliziran i u skladu s propisima o izdavanju računa.
+* Sigurnosne politike: Sustav mora ispunjavati sve interne sigurnosne politike tvrtke VaraždinBus, uključujući kontrolu pristupa, autentifikaciju i autorizaciju korisnika.
+
+2. Hardverska ograničenja:
+
+* Razvoj za mobilne uređaje: Sustav mora biti optimiziran za korištenje na mobilnim uređajima s ograničenim resursima (baterija, memorija, procesor).
+* Povezivost: Sustav mora funkcionirati i u područjima s lošim internetskim signalom.
+
+3. Potreba za prilagodbom drugim sustavima:
+
+* Interakcija s postojećim sustavima: Sustav se mora integrirati s postojećim sustavima VaraždinBusa, kao što su sustav za prodaju karata i sustav za praćenje vozila.
+* Zastarjeli sustavi: Mogućnost da se sustav integrira s eventualno zastarjelim sustavima koji se koriste u tvrtki.
+
+4. Sigurnosna kritičnost aplikacije:
+
+* Upravljanje opasnim strojevima: Sustav ne upravlja opasnim strojevima u direktnom smislu.
+* Medicinski uređaji: Sustav ne radi s medicinskim uređajima.
+* Osjetljivi i povjerljivi podaci: Sustav obrađuje osjetljive podatke o putnicima i zaposlenicima, stoga je potrebno osigurati visoku razinu sigurnosti.
+
+5. Zahtjevi za pouzdanošću:
+
+* Pristup, alati i prakse: Razvoj sustava mora se provoditi uz korištenje odgovarajućeg pristupa, alata i praksi u programiranju, modeliranju i testiranju.
+* Standardi: Sustav mora ispunjavati relevantne standarde za pouzdanost softvera.
+
 ### Pretpostavke i ovisnosti
+Važno je da VaraždinBus prati promjene u potražnji, infrastrukturi, regulisanju i tehnologiji i da se prema tome prilagođava. To može uključivati promjenu linija autobusa, dodavanje novih linija ili ukidanje linija koje više nisu potrebne.
+
+VaraždinBus bi trebao redovito informirati putnike o promjenama u linijama i vremenu polaska autobusa. To se može učiniti kroz web stranicu, mobilnu aplikaciju, oglase na autobusnim stanicama i u autobusu.
+Osim promjena u linijama, moguće je da se promijeni i vrijeme polaska autobusa. 
+
 ### Ostalo
+Sustav VaraždinBus bi trebao biti dostupan na više jezika, ovisno o potrebama putnika.
+Višejezičnost sustava može poboljšati korisničko iskustvo za putnike koji ne govore hrvatski jezik.
 ## Funckionalni zahtjevi
 ### Dinamika realizacije zahtjeva
 ## Nefunkcionalni zahtjevi
