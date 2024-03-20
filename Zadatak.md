@@ -1,8 +1,8 @@
 #                               Specifikacija softverskih zahtjeva za sustav upravljanja gradskim prijevozom putnika
-                                                                                                                         Kolegij: Programsko inženjerstvo
-                                                                                                                                   Akademska godina: 2024
-                                                                                                                                        Autor: Luka Kukec
-                                                                                                                                         Datum: 20.3.2024
+                                                                                                      Kolegij: Programsko inženjerstvo
+                                                                                                      Akademska godina: 2024
+                                                                                                      Autor: Luka Kukec
+                                                                                                      Datum: 20.3.2024
 
 ## Uvod
 ### Svrha
