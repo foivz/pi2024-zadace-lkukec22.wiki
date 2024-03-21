@@ -209,47 +209,47 @@ Višejezičnost sustava može poboljšati korisničko iskustvo za putnike koji n
 
 Identifikator | VB-1
 -|-
-Zahtjev | raaa
-Obrazloženje | aaaaaaa
-Način provjere | aaaa
-Prioritet[1-5] | aaaa
-Izvor/Porijeklo | brr
+Zahtjev | Sustav će omogućiti prikaz informacija o linijama i voznom redu
+Obrazloženje | Putnicima je najbitnije znati koje linije bus vozi te u koje vrijeme, dakle informacije koje se trebaju prikazivati su: broj linije, rutu, redoslijed stanica, vozne redove i radno vrijeme.
+Način provjere | Provjeriti da li su informacije javno dostupne na stranici, mobilnoj aplikaciji i na autobusnim stanicama. Potrebno je provjeriti da li su informacije točne i da su čitljive.
+Prioritet[1-5] | 1
+Izvor/Porijeklo | Korisničke specifikacije
 
 Identifikator | VB-2
 -|-
-Zahtjev | raaa
-Obrazloženje | aaaaaaa
-Način provjere | aaaa
-Prioritet[1-5] | aaaa
-Izvor/Porijeklo | brr
+Zahtjev | Unos i ažuriranje podataka o voznom parku
+Obrazloženje | Sustav će omogućiti unos i ažuriranje podataka o voznom parku. Podaci su potrebni za upravljanje autobusima, praćenje servisiranja i nabava novih autobusa. Mogućnost unosa i ažuriranja imaju tehničko osoblje i vozači autobusa.
+Način provjere | Provjeriti je li moguće unjeti i ažurirati podatka te da li oni ostaju upisani. Provjeriti ovlasti za unos i ažuriranje.
+Prioritet[1-5] | 2
+Izvor/Porijeklo | Korisničke specifikacije
 
 Identifikator | VB-3
 -|-
-Zahtjev | raaa
-Obrazloženje | aaaaaaa
-Način provjere | aaaa
-Prioritet[1-5] | aaaa
-Izvor/Porijeklo | brr
+Zahtjev | Izrada izvješća o prodaji karata
+Obrazloženje | Sustav će omogućiti generiranje izvješća o prodaju karata. Informacije koje ćemo vidjeti su: broj prodanih karata, ukupni prihod, prodaju po linijama i vrijeme kada je prodano najviše karata.
+Način provjere | Provjeriti da li izvješće točno generira podatke te provjeriti mogućnost sortiranja.
+Prioritet[1-5] | 3
+Izvor/Porijeklo | Korisničke specifikacije
 
 Identifikator | VB-4
 -|-
-Zahtjev | raaa
-Obrazloženje | aaaaaaa
-Način provjere | aaaa
-Prioritet[1-5] | aaaa
-Izvor/Porijeklo | brr
+Zahtjev | Prikaz statističkih podataka o korištenju sustava
+Obrazloženje | Sustav će omogućiti prikaz statističkih podataka o broju putnika, broju prodanih karata, koje linije se najviše koriste te koji vremenski periodi imaju najveću gužvu.
+Način provjere | Provjeriti točnost prikaza podataka
+Prioritet[1-5] | 3
+Izvor/Porijeklo | Korisničke specifikacije
 
 Identifikator | VB-5
 -|-
-Zahtjev | raaa
-Obrazloženje | aaaaaaa
-Način provjere | aaaa
-Prioritet[1-5] | aaaa
+Zahtjev | Online kupnja karata
+Obrazloženje | Putnicima je pogodno kupiti kartu online te povećava efikasnost.
+Način provjere | Provjeriti dostupnost funkcije za online kupnju karta. Provjeriti proces kupnje karte i integraciju s platformama za plaćanje. Provjeriti sigurnost sustava za online plaćanje.
+Prioritet[1-5] | 1
 Izvor/Porijeklo | brr
 
 Identifikator | VB-6
 -|-
-Zahtjev | raaa
+Zahtjev | Upravljanje profilima
 Obrazloženje | aaaaaaa
 Način provjere | aaaa
 Prioritet[1-5] | aaaa
@@ -257,7 +257,7 @@ Izvor/Porijeklo | brr
 
 Identifikator | VB-7
 -|-
-Zahtjev | raaa
+Zahtjev | Obavještavanje putnika
 Obrazloženje | aaaaaaa
 Način provjere | aaaa
 Prioritet[1-5] | aaaa
@@ -274,9 +274,15 @@ Izvor/Porijeklo | brr
 ### Dinamika realizacije zahtjeva
 ## Nefunkcionalni zahtjevi
 ### Izgled softvera
+NFZ-1 - 
 ### Upotrebljivost softvera
+NFZ-2 -
 ### Performanse softvera
+NFZ-3 -
 ### Izvođenje softvera i okruženje
+NFZ-4 -
 ### Sigurnost i privatnost
+NFZ-5 -
 ### Ostalo
+Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 ## Skice zaslona
