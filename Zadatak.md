@@ -207,6 +207,70 @@ Sustav VaraždinBus bi trebao biti dostupan na više jezika, ovisno o potrebama 
 Višejezičnost sustava može poboljšati korisničko iskustvo za putnike koji ne govore hrvatski jezik.
 ## Funckionalni zahtjevi
 
+Identifikator | VB-1
+-|-
+Zahtjev | raaa
+Obrazloženje | aaaaaaa
+Način provjere | aaaa
+Prioritet[1-5] | aaaa
+Izvor/Porijeklo | brr
+
+Identifikator | VB-2
+-|-
+Zahtjev | raaa
+Obrazloženje | aaaaaaa
+Način provjere | aaaa
+Prioritet[1-5] | aaaa
+Izvor/Porijeklo | brr
+
+Identifikator | VB-3
+-|-
+Zahtjev | raaa
+Obrazloženje | aaaaaaa
+Način provjere | aaaa
+Prioritet[1-5] | aaaa
+Izvor/Porijeklo | brr
+
+Identifikator | VB-4
+-|-
+Zahtjev | raaa
+Obrazloženje | aaaaaaa
+Način provjere | aaaa
+Prioritet[1-5] | aaaa
+Izvor/Porijeklo | brr
+
+Identifikator | VB-5
+-|-
+Zahtjev | raaa
+Obrazloženje | aaaaaaa
+Način provjere | aaaa
+Prioritet[1-5] | aaaa
+Izvor/Porijeklo | brr
+
+Identifikator | VB-6
+-|-
+Zahtjev | raaa
+Obrazloženje | aaaaaaa
+Način provjere | aaaa
+Prioritet[1-5] | aaaa
+Izvor/Porijeklo | brr
+
+Identifikator | VB-7
+-|-
+Zahtjev | raaa
+Obrazloženje | aaaaaaa
+Način provjere | aaaa
+Prioritet[1-5] | aaaa
+Izvor/Porijeklo | brr
+
+Identifikator | VB-8
+-|-
+Zahtjev | raaa
+Obrazloženje | aaaaaaa
+Način provjere | aaaa
+Prioritet[1-5] | aaaa
+Izvor/Porijeklo | brr
+
 ### Dinamika realizacije zahtjeva
 ## Nefunkcionalni zahtjevi
 ### Izgled softvera
