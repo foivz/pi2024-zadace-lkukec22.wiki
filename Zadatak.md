@@ -206,6 +206,7 @@ Osim promjena u linijama, moguće je da se promijeni i vrijeme polaska autobusa.
 Sustav VaraždinBus bi trebao biti dostupan na više jezika, ovisno o potrebama putnika.
 Višejezičnost sustava može poboljšati korisničko iskustvo za putnike koji ne govore hrvatski jezik.
 ## Funckionalni zahtjevi
+
 ### Dinamika realizacije zahtjeva
 ## Nefunkcionalni zahtjevi
 ### Izgled softvera
