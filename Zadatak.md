@@ -103,46 +103,26 @@ U ovom poglavlju ćemo vizualizirati način interakcije korisnika s VaraždinBus
 
 ## Općeniti opis
 ### Perspektiva proizvoda
-Kontekst i integracija:
+Softversko rješenje za VaraždinBus je samostalno rješenje koje ne ovisi o drugim sustavima.
 
-Sustav VaraždinBus neće biti izolirano softversko rješenje, već će se integrirati s nizom drugih sustava, softvera i hardvera:
+Interakcija s vanjskim sustavima:
 
-Interni sustavi:
-* Sustav za upravljanje financijama
-* Sustav za upravljanje ljudskim resursima
-* Sustav za nadzor kamera
-Eksterni sustavi:
-* Platforme za online plaćanje
-* Sustavi za planiranje ruta
-* Javni API-ji za geolokaciju i prometne informacije
-Hardver:
-* GPS prijemnici u autobusima
-* Kiosci na autobusnim stanicama
-* Validatori karata u autobusima
-* Mobilni telefoni putnika
-Odnos s nadređenim sustavom:
+Web stranica: Rješenje će se integrirati s web stranicom VaraždinBusa za prikaz informacija o linijama, voznom redu i prodaju karata.
+Mobilna aplikacija: Rješenje će se integrirati s mobilnom aplikacijom VaraždinBusa za prikaz informacija o linijama, voznom redu, validaciju karata i praćenje lokacije autobusa.
+Sustav za planiranje putovanja: Rješenje će se integrirati s popularnim sustavima za planiranje putovanja (Google Maps, OpenTripPlanner) za prikaz opcija putovanja koje kombiniraju gradski prijevoz s drugim načinima transporta.
+Platforma za plaćanje: Rješenje će se integrirati s platformom za online plaćanje za kupovinu karata.
+DMBS: Rješenje će koristiti bazu podataka za pohranu informacija o linijama, voznom redu, kartama, profilima korisnika i podacima o vozilima.
+Operacijski sustav: Rješenje će raditi na Linux operativnom sustavu.
+Interakcija s hardverom:
 
-Sustav VaraždinBus se ne smatra dijelom većeg sustava, već će funkcionirati kao samostalno rješenje. Ipak, integracija s internim sustavima će biti potrebna za funkcionalnost poput:
+Validator karata: Rješenje će komunicirati s validatorima karata u autobusima za validaciju karata i prikaz informacija o karti.
+GPS prijemnik: Rješenje će koristiti GPS prijemnike u autobusima za praćenje lokacije autobusa.
+Mobilni uređaji: Rješenje će se koristiti na mobilnim uređajima (pametnim telefonima i tabletima) za prikaz informacija o linijama, voznom redu, validaciju karata i praćenje lokacije autobusa.
+Sučelja:
 
-* Dohvaćanje podataka o zaposlenicima
-* Upravljanje financijama vezanim za prodaju karata
-* Integracija s nadzornim kamerama u autobusima
-Vanjski sustavi i softver:
-
-Za funkcioniranje, VaraždinBus će se oslanjati na sljedeće vanjske sustave i softver:
-
-* DMBS: PostgreSQL baza podataka za pohranu svih podataka sustava
-* Operacijski sustav: Linux server za hosting sustava
-* Web server: Apache za servisiranje web sučelja
-* Web servisi: REST API za integraciju s mobilnom aplikacijom i kioscima
-* Platforme za online plaćanje: Integracija s popularnim platformama za online kupnju karata
-* API-ji: Google Maps API za prikaz karata i ruta, OpenWeather API za meteorološke informacije
-Sučelja s hardverom:
-
-* GPS prijemnici: Primanje podataka o lokaciji autobusa u realnom vremenu
-* Kiosci: Interakcija s kioscima za prikaz informacija i kupnju karata
-* Validatori karata: Provjera valjanosti karata u autobusima
-* Mobilni telefoni: Komunikacija s mobilnom aplikacijom putem interneta
+API: Rješenje će izložiti API za integraciju s web stranicom, mobilnom aplikacijom i sustavima za planiranje putovanja.
+Web servis: Rješenje će koristiti web servise za integraciju s platformom za plaćanje i DMBS-om.
+Komunikacijski protokoli: Rješenje će koristiti standardne komunikacijske protokole za komunikaciju s validatorima karata, GPS prijemnicima i mobilnim uređajima.
 
 ### Funkcije proizvoda
 VaraždinBus mora imati sljedeće funkcije:
@@ -150,13 +130,13 @@ VaraždinBus mora imati sljedeće funkcije:
 * Unos i ažuriranje podataka o voznom parku
 * Izrada izvješća o prodaji karata
 * Prikaz statističkih podataka o korištenju sustava
-* Sustav mora omogućiti online kupnju karata
-* Sustav mora omogućiti validaciju karata u autobusima
-* Sustav mora pratiti lokaciju autobusa u realnom vremenu
-* Sustav mora biti siguran i zaštićivati ​​podatke o putnicima i zaposlenicima
+* Validacija karata u autobusu
+* Upravljanje profilima
+* Praćenje autobusa
+* Upravljanje rasporeda rada vozača
 
 ### Karakteristike korisnika
-VaraždinBus: Različiti korisnici, različite uloge
+
 Korisnici VaraždinBus sustava mogu se podijeliti u tri ključne grupe: vozači autobusa, tehničko osoblje i putnici. Svaka grupa ima svoje specifične uloge i dozvole u sustavu.
 
 Vozači autobusa su oni koji su zaduženi za siguran i efikasan prijevoz putnika. Oni moraju posjedovati valjanu vozačku dozvolu, iskustvo vožnje autobusa i dobro poznavanje linija i voznog reda. Njihove dozvole uključuju praćenje lokacije autobusa, upravljanje vozilom i osvrt na kamere.
@@ -165,7 +145,6 @@ Tehničko osoblje je odgovorno za održavanje autobusa i IT sustava. To uključu
 
 Putnici su korisnici usluge prijevoza. Oni mogu biti redoviti putnici koji koriste VaraždinBus na dnevnoj bazi, ili privremeni putnici koji koriste uslugu povremeno. Njihove dozvole su ograničene na pregled informacija o linijama, voznom redu i kupnju karata.
 
-Osim ovih ključnih grupa, postoje i posebne grupe korisnika koje se moraju uzeti u obzir, kao što su umirovljenici i osobe s invaliditetom. Njihove potrebe i ograničenja moraju se pažljivo razmotriti u dizajnu i funkcionalnosti sustava.
 
 ### Ograničenja
 1. Zakonski i korporativni propisi i regulative:
