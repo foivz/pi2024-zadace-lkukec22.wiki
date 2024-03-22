@@ -241,3 +241,5 @@ NFZ-2 - Sustav će imati mogućnost biti korišten i na engleskom jeziku
 ### Ostalo
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 ## Skice zaslona
+Skica zaslona prijava u sustav
+![Screenshot 2024-03-22 155520](https://github.com/foivz/pi2024-zadace-lkukec22/assets/149576776/a6c76fa8-0d7c-4868-a82c-5727b7e4213a)
