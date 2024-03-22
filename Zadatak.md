@@ -244,3 +244,27 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 Skica zaslona prijava u sustav
 
 [![Prijava u sustav](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Prijava%20u%20sustav.png)](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Prijava%20u%20sustav.png)
+
+Skica zaslona praćenje autobusa
+
+[![Praćenje autobusa](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Pracenje%20autobusa.png)][(https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Prijava%20u%20sustav.png](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Pracenje%20autobusa.png))
+
+Skica zaslona informacije o liniji
+
+[![Informacije o liniji](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Info%20o%20linijama.png)](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Info%20o%20linijama.png)
+
+Skica zaslona generiranja izvještaja
+
+[![Generiranja izvještaja](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Generiranje%20izvjestaja.png)](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Generiranje%20izvjestaja.png)
+
+Skica zaslona unosa linija
+
+[![Unos linija](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Unos%20linija.png)](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Unos%20linija.png)
+
+Skica zaslona statističkih podataka
+
+[![Statistički podatci](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Statisticki%20podaci.png)](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Statisticki%20podaci.png)
+
+Skica zaslona raspored reda vozača
+
+[![Raspored reda vozača](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Raspored%20reda%20vozaca.png)](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Raspored%20reda%20vozaca.png)
