@@ -35,20 +35,8 @@ Programsko rješenje će se upotrebljavati od dvije strane:
 * Znanje gdje se autobus nalazi
 
 Softversko rješenje (naziv) : VaraždinBus
-Verzija: 1.0
 
 Tip: Potpuno novo rješenje
-
-Funkcionalnost:
-
-* Upravljanje voznim parkom
-* Upravljanje stanicama
-* Upravljanje linijama
-* Upravljanje voznim redom
-* Praćenje lokacije autobusa
-* Prodaja karata online
-* Prikaz informacija na kioscima
-
 
 Dobrobiti i unaprjeđenja:
 
@@ -69,19 +57,24 @@ Dobrobiti i unaprjeđenja:
 Pojmovi:
 
 * VaraždinBus: Softversko rješenje za upravljanje gradskim prijevozom putnika u Varaždinu.
-* Kiosk: Interaktivni terminal s ekranom na dodir koji se koristi za kupovinu karata i prikaz informacija o voznom parku, stanicama, linijama i voznom redu.
 * Vozni park: Skup svih autobusa koje koristi gradski prijevoz.
 * Stanica: Mjesto na autobusnoj ruti gdje se autobus zaustavlja da bi ukrcao i iskrcao putnike.
 * Linija: Putanja kojom autobus vozi.
 * Vozni red: Raspored polaska i dolaska autobusa na svakoj stanici.
 * Putnik: Osoba koja koristi usluge gradskog prijevoza.
+* Validator: Uređaj koji se koristi za provjeru valjanosti karata.
+* Karta: Dokument koji daje pravo na korištenje sustava gradskog prijevoza.
 
-//Akronimi i skraćenice:
+Akronimi i skraćenice:
 
+* GDPR: General Data Protection Regulation (Opća uredba o zaštiti podataka)
+* API: Application Programming Interface (Sučelje za programiranje aplikacija)
+* DBMS: Database Management System (Sustav za upravljanje bazama podataka)
+* GPS: Global Positioning System (Globalni sustav za pozicioniranje)
 
 ### Reference
-Web stranica Gradskog prijevoza Varaždin: https://varazdin.hr/gradski-buseki/
-Zakon o prijevozu putnika: https://www.zakon.hr/z/245/Zakon-o-prijevozu-u-cestovnom-prometu
+* Web stranica Gradskog prijevoza Varaždin: https://varazdin.hr/gradski-buseki/
+* Zakon o prijevozu putnika: https://www.zakon.hr/z/245/Zakon-o-prijevozu-u-cestovnom-prometu
 
 ### Struktura dokumenta
 
@@ -204,7 +197,7 @@ Izvor/Porijeklo | Korisničke specifikacije
 Identifikator | VB-7
 -|-
 Zahtjev | Praćenja autobusa
-Obrazloženje |  Sustav će pratiti lokaciju autobusa u realnom vremenu koristeći GPS prijemnike. Informacije o lokaciji će biti dostupne zaposlenicima u dispečerskoj službi
+Obrazloženje |  Sustav će pratiti lokaciju autobusa u realnom vremenu koristeći GPS prijemnike. Informacije o lokaciji će biti dostupne zaposlenicima u administraciji
 Način provjere | Provjeriti točnost i ažurnost informacija o lokaciji autobusa.
 Prioritet[1-5] | 2
 Izvor/Porijeklo | Korisničke specifikacije
@@ -212,7 +205,7 @@ Izvor/Porijeklo | Korisničke specifikacije
 Identifikator | VB-8
 -|-
 Zahtjev | Upravljanje rasporeda rada vozača
-Obrazloženje | Sustav će omogućiti upravljanje i planiranje rasporeda rada vozača.
+Obrazloženje | Sustav će omogućiti upravljanje i planiranje rasporeda rada vozača kako bi se uvijek znalo koji vozač vozi koji bus.
 Način provjere | Definirati i izmijeniti raspored rada vozača.
 Prioritet[1-5] | 3
 Izvor/Porijeklo | Korisničke specifikacije
