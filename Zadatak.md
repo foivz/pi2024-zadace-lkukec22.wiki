@@ -103,28 +103,17 @@ U ovom poglavlju ćemo vizualizirati način interakcije korisnika s VaraždinBus
 
 ## Općeniti opis
 ### Perspektiva proizvoda
-Softversko rješenje za VaraždinBus je samostalno rješenje koje ne ovisi o drugim sustavima.
+Sustav upravljanja gradskim prijevozom putnika u Varaždinu ne samo da digitalizira postojeće procese, već nudi i značajna poboljšanja u svim aspektima prijevoznog sustava.
+Ovaj softver je samostalno rješenje koje ne ovisi o drugim sustavima. To znači da je njegova funkcionalnost neovisna o dostupnosti i funkcionalnosti drugih sustava.
 
-Interakcija s vanjskim sustavima:
+Sustav se integrira s popularnim sustavima za planiranje putovanja (Google Maps), platformom za online plaćanje i DBMS-om. Ova integracija omogućava besprijekornu suradnju različitih komponenti i nudi korisnicima sveobuhvatno iskustvo.
 
-Web stranica: Rješenje će se integrirati s web stranicom VaraždinBusa za prikaz informacija o linijama, voznom redu i prodaju karata.
-Mobilna aplikacija: Rješenje će se integrirati s mobilnom aplikacijom VaraždinBusa za prikaz informacija o linijama, voznom redu, validaciju karata i praćenje lokacije autobusa.
-Sustav za planiranje putovanja: Rješenje će se integrirati s popularnim sustavima za planiranje putovanja (Google Maps, OpenTripPlanner) za prikaz opcija putovanja koje kombiniraju gradski prijevoz s drugim načinima transporta.
-Platforma za plaćanje: Rješenje će se integrirati s platformom za online plaćanje za kupovinu karata.
-DMBS: Rješenje će koristiti bazu podataka za pohranu informacija o linijama, voznom redu, kartama, profilima korisnika i podacima o vozilima.
-Operacijski sustav: Rješenje će raditi na Linux operativnom sustavu.
-Interakcija s hardverom:
+Komunikacija s validatorima karata u autobusima osigurava validaciju karata i prikaz informacija o njima. GPS prijemnici prate lokaciju autobusa u realnom vremenu, što omogućuje praćenje i optimizaciju ruta. Uređaji se koriste za prikaz informacija o linijama, voznom redu, validaciju karata i praćenje lokacije autobusa. 
 
-Validator karata: Rješenje će komunicirati s validatorima karata u autobusima za validaciju karata i prikaz informacija o karti.
-GPS prijemnik: Rješenje će koristiti GPS prijemnike u autobusima za praćenje lokacije autobusa.
-Mobilni uređaji: Rješenje će se koristiti na mobilnim uređajima (pametnim telefonima i tabletima) za prikaz informacija o linijama, voznom redu, validaciju karata i praćenje lokacije autobusa.
-Sučelja:
-
-API: Rješenje će izložiti API za integraciju s web stranicom, mobilnom aplikacijom i sustavima za planiranje putovanja.
-Web servis: Rješenje će koristiti web servise za integraciju s platformom za plaćanje i DMBS-om.
-Komunikacijski protokoli: Rješenje će koristiti standardne komunikacijske protokole za komunikaciju s validatorima karata, GPS prijemnicima i mobilnim uređajima.
+API sustava omogućava integraciju s web stranicom, mobilnom aplikacijom i sustavima za planiranje putovanja. Web servisi se koriste za integraciju s platformom za online plaćanje i DBMS-om. Korištenje standardnih komunikacijskih protokola osigurava besprijekornu komunikaciju s validatorima karata, GPS prijemnicima i mobilnim uređajima.
 
 ### Funkcije proizvoda
+
 VaraždinBus mora imati sljedeće funkcije:
 * Prikaz informacija o linijama i voznom redu
 * Unos i ažuriranje podataka o voznom parku
@@ -147,42 +136,21 @@ Putnici su korisnici usluge prijevoza. Oni mogu biti redoviti putnici koji koris
 
 
 ### Ograničenja
-1. Zakonski i korporativni propisi i regulative:
+Sustav mora biti u skladu s GDPR propisima koji se odnose na zaštitu osobnih podataka putnika i zaposlenika. To znači da se podaci moraju prikupljati, pohranjivati i obrađivati na siguran i transparentan način. Sustav mora biti fiskaliziran i u skladu s propisima o izdavanju računa. Osim toga, mora ispunjavati sve interne sigurnosne politike tvrtke VaraždinBus, uključujući kontrolu pristupa, autentifikaciju i autorizaciju korisnika.
 
-* GDPR: Sustav mora biti u skladu s GDPR propisima koji se odnose na zaštitu osobnih podataka putnika i zaposlenika. To uključuje prikupljanje, pohranu i obradu podataka na siguran i transparentan način.
-* Fiskalizacija: Sustav mora biti fiskaliziran i u skladu s propisima o izdavanju računa.
-* Sigurnosne politike: Sustav mora ispunjavati sve interne sigurnosne politike tvrtke VaraždinBus, uključujući kontrolu pristupa, autentifikaciju i autorizaciju korisnika.
+Novi sustav se mora integrirati s postojećim sustavima, kao što su sustav za prodaju karata i sustav za praćenje vozila.
 
-2. Hardverska ograničenja:
-
-* Razvoj za mobilne uređaje: Sustav mora biti optimiziran za korištenje na mobilnim uređajima s ograničenim resursima (baterija, memorija, procesor).
-* Povezivost: Sustav mora funkcionirati i u područjima s lošim internetskim signalom.
-
-3. Potreba za prilagodbom drugim sustavima:
-
-* Interakcija s postojećim sustavima: Sustav se mora integrirati s postojećim sustavima VaraždinBusa, kao što su sustav za prodaju karata i sustav za praćenje vozila.
-* Zastarjeli sustavi: Mogućnost da se sustav integrira s eventualno zastarjelim sustavima koji se koriste u tvrtki.
-
-4. Sigurnosna kritičnost aplikacije:
-
-* Upravljanje opasnim strojevima: Sustav ne upravlja opasnim strojevima u direktnom smislu.
-* Medicinski uređaji: Sustav ne radi s medicinskim uređajima.
-* Osjetljivi i povjerljivi podaci: Sustav obrađuje osjetljive podatke o putnicima i zaposlenicima, stoga je potrebno osigurati visoku razinu sigurnosti.
-
-5. Zahtjevi za pouzdanošću:
-
-* Pristup, alati i prakse: Razvoj sustava mora se provoditi uz korištenje odgovarajućeg pristupa, alata i praksi u programiranju, modeliranju i testiranju.
-* Standardi: Sustav mora ispunjavati relevantne standarde za pouzdanost softvera.
+Razvoj sustava mora se provoditi uz korištenje odgovarajućeg pristupa, alata i praksi u programiranju, modeliranju i testiranju. Sustav mora ispunjavati relevantne standarde za pouzdanost softvera.
 
 ### Pretpostavke i ovisnosti
 Važno je da VaraždinBus prati promjene u potražnji, infrastrukturi, regulisanju i tehnologiji i da se prema tome prilagođava. To može uključivati promjenu linija autobusa, dodavanje novih linija ili ukidanje linija koje više nisu potrebne.
 
-VaraždinBus bi trebao redovito informirati putnike o promjenama u linijama i vremenu polaska autobusa. To se može učiniti kroz web stranicu, mobilnu aplikaciju, oglase na autobusnim stanicama i u autobusu.
+VaraždinBus bi trebao redovito informirati putnike o promjenama u linijama i vremenu polaska autobusa. To se može učiniti kroz web stranicu, oglase na autobusnim stanicama i u autobusu.
 Osim promjena u linijama, moguće je da se promijeni i vrijeme polaska autobusa. 
 
 ### Ostalo
-Sustav VaraždinBus bi trebao biti dostupan na više jezika, ovisno o potrebama putnika.
-Višejezičnost sustava može poboljšati korisničko iskustvo za putnike koji ne govore hrvatski jezik.
+Nema potrebe za elaboracijom dodatnih aspekata
+
 ## Funckionalni zahtjevi
 
 Identifikator | VB-1
