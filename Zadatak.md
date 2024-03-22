@@ -247,7 +247,7 @@ Skica zaslona prijava u sustav
 
 Skica zaslona praćenje autobusa
 
-[![Praćenje autobusa](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Pracenje%20autobusa.png)][(https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Prijava%20u%20sustav.png](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Pracenje%20autobusa.png))
+[![Praćenje autobusa](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Pracenje%20autobusa.png)](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Pracenje%20autobusa.png)
 
 Skica zaslona informacije o liniji
 
