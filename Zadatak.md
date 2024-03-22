@@ -10,8 +10,7 @@ Datum: 20.4.2024
 ## Uvod
 
 ### Svrha
-Svrha
-Ovaj dokument predstavlja specifikaciju softverskih zahtjeva za sustav upravljanja gradskim prijevozom putnika. Služi kao formalni opis funkcionalnih i nefunkcionalnih zahtjeva sustava te kao podloga za njegovu izradu i testiranje. Specifikacija zahtjeva je izrađena na temelju inicijalnih korisničkih zahtjeva dostavljenih od strane nastavnika na kolegiju
+Ovaj dokument predstavlja specifikaciju softverskih zahtjeva za sustav upravljanja gradskim prijevozom putnika. Služi kao formalni opis funkcionalnih i nefunkcionalnih zahtjeva sustava te kao podloga za njegovu izradu i testiranje. Specifikacija zahtjeva je izrađena na temelju inicijalnih korisničkih zahtjeva dostavljenih od strane nastavnika na kolegiju.
 
 Ciljana skupina:
 
@@ -47,9 +46,9 @@ Funkcionalnost:
 * Upravljanje linijama
 * Upravljanje voznim redom
 * Praćenje lokacije autobusa
-* Prodaja karata
+* Prodaja karata online
 * Prikaz informacija na kioscima
-* Mobilna aplikacija za putnike
+
 
 Dobrobiti i unaprjeđenja:
 
@@ -265,7 +264,7 @@ Izvor/Porijeklo | brr
 
 Identifikator | VB-8
 -|-
-Zahtjev | mogucnost pretrazivanja?????????????????????????????????????????????
+Zahtjev | Praćenja autobusa
 Obrazloženje | aaaaaaa
 Način provjere | aaaa
 Prioritet[1-5] | aaaa
