@@ -275,20 +275,22 @@ Inicijalna verzija softvera:
 
 Zahtjevi koji će biti implementirani u inicijalnoj verziji softvera su:
 
-VB-1: Prikaz informacija o linijama i voznom redu
-VB-5: Validacija karata u autobusima
-VB-6: Upravljanje profilima
-VB-7: Praćenje autobusa
+* VB-1: Prikaz informacija o linijama i voznom redu
+* VB-2: Unos i ažuriranje podataka o voznom parku
+* VB-3: Izrada izvješća o prodaji karata
+* VB-4: Prikaz statističkih podataka o korištenju sustava
+* VB-6: Upravljanje profilima
+
 Ovi zahtjevi su ključni za osnovnu funkcionalnost sustava i omogućavaju VaraždinBusovo upravljanje vozilma i prodajom karata.
 
 Buduće verzije softvera:
 
 Zahtjevi koji će biti implementirani u budućim verzijama softvera su:
 
-VB-2: Unos i ažuriranje podataka o voznom parku
-VB-3: Izrada izvješća o prodaji karata
-VB-4: Prikaz statističkih podataka o korištenju sustava
-VB-8: Upravljanje rasporeda rada vozača
+* VB-5: Validacija karata u autobusu
+* VB-7: Praćenje autobusa
+* VB-8: Upravljanje rasporeda rada vozača
+
 Ovi zahtjevi nadograđuju osnovnu funkcionalnost i pomažu u poboljšanju upravljanja, analize i optimizacije sustava.
 ## Nefunkcionalni zahtjevi
 ### Izgled softvera
