@@ -243,4 +243,4 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 ## Skice zaslona
 Skica zaslona prijava u sustav
 
-[![Prijava u sustav](https://github.com/foivz/pi2024-zadace-lkukec22/assets/149576776/a6c76fa8-0d7c-4868-a82c-5727b7e4213a)](https://github.com/foivz/pi2024-zadace-lkukec22/assets/149576776/a6c76fa8-0d7c-4868-a82c-5727b7e4213a)
+[![Prijava u sustav](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Prijava%20u%20sustav.png)](https://github.com/foivz/pi2024-zadace-lkukec22/blob/master/Documentation/Prijava%20u%20sustav.png)
