@@ -97,7 +97,7 @@ U ovom poglavlju ćemo detaljno definirati funkcionalne zahtjeve za sustav Vara�
 
 U ovom poglavlju ćemo definirati nefunkcionalne zahtjeve za sustav VaraždinBus.
 
-* Poglavlje 5: Grafičko korisničko sučelje 
+* Poglavlje 5: Skice 
 
 U ovom poglavlju ćemo vizualizirati način interakcije korisnika s VaraždinBus sustavom pomoću skica korisničkog sučelja.
 
@@ -209,8 +209,8 @@ Višejezičnost sustava može poboljšati korisničko iskustvo za putnike koji n
 Identifikator | VB-1
 -|-
 Zahtjev | Sustav će omogućiti prikaz informacija o linijama i voznom redu
-Obrazloženje | Putnicima je najbitnije znati koje linije bus vozi te u koje vrijeme, dakle informacije koje se trebaju prikazivati su: broj linije, rutu, redoslijed stanica, vozne redove i radno vrijeme.
-Način provjere | Provjeriti da li su informacije javno dostupne na stranici, mobilnoj aplikaciji i na autobusnim stanicama. Potrebno je provjeriti da li su informacije točne i da su čitljive.
+Obrazloženje | zaposlenici VaraždinBusa trebaju imati jasan i lak pristup informacijama o linijama i voznom redu.
+Način provjere | Provjeriti da li su informacije javno dostupne na stranici. Potrebno je provjeriti da li su informacije točne i da su čitljive.
 Prioritet[1-5] | 1
 Izvor/Porijeklo | Korisničke specifikacije
 
@@ -240,38 +240,56 @@ Izvor/Porijeklo | Korisničke specifikacije
 
 Identifikator | VB-5
 -|-
-Zahtjev | Online kupnja karata
-Obrazloženje | Putnicima je pogodno kupiti kartu online te povećava efikasnost.
-Način provjere | Provjeriti dostupnost funkcije za online kupnju karta. Provjeriti proces kupnje karte i integraciju s platformama za plaćanje. Provjeriti sigurnost sustava za online plaćanje.
+Zahtjev | Validacija karata u autobusima
+Obrazloženje | Sustav će omogućavati validaciju karata u autobusima korištenjem validatora karata. Nakon validacije karte, sustav će prikazati informacije o valjanosti karte i preostalom broju vožnji. Sustav će spriječiti višestruko korištenje validiranih karata u okviru određenog vremenskog ograničenja.
+Način provjere |  Provjeriti funkcionalnost validacije karata, prikaz informacija o karti te mehanizam sprječavanja ponovnog korištenja karte unutar određenog vremenskog intervala.
 Prioritet[1-5] | 1
-Izvor/Porijeklo | brr
+Izvor/Porijeklo | Korisničke specifikacije
 
 Identifikator | VB-6
 -|-
 Zahtjev | Upravljanje profilima 
-Obrazloženje | aaaaaaa
-Način provjere | aaaa
-Prioritet[1-5] | aaaa
-Izvor/Porijeklo | brr
+Obrazloženje |  Sustav će omogućiti kreiranje i upravljanje profilima između administratora i vozača busa. Profili će sadržavati osnovne kontakt informacije, uloge i dozvole u sustavu.
+Način provjere | Provjeriti funkcionalnost kreiranja, ažuriranja i brisanja profila, te dodjeljivanja dozvola.
+Prioritet[1-5] | 1
+Izvor/Porijeklo | Korisničke specifikacije
 
 Identifikator | VB-7
 -|-
-Zahtjev | Obavještavanje putnika
-Obrazloženje | aaaaaaa
-Način provjere | aaaa
-Prioritet[1-5] | aaaa
-Izvor/Porijeklo | brr
+Zahtjev | Praćenja autobusa
+Obrazloženje |  Sustav će pratiti lokaciju autobusa u realnom vremenu koristeći GPS prijemnike. Informacije o lokaciji će biti dostupne zaposlenicima u dispečerskoj službi
+Način provjere | Provjeriti točnost i ažurnost informacija o lokaciji autobusa.
+Prioritet[1-5] | 2
+Izvor/Porijeklo | Korisničke specifikacije
 
 Identifikator | VB-8
 -|-
-Zahtjev | Praćenja autobusa
-Obrazloženje | aaaaaaa
-Način provjere | aaaa
-Prioritet[1-5] | aaaa
-Izvor/Porijeklo | brr
+Zahtjev | Upravljanje rasporeda rada vozača
+Obrazloženje | Sustav će omogućiti upravljanje i planiranje rasporeda rada vozača.
+Način provjere | Definirati i izmijeniti raspored rada vozača.
+Prioritet[1-5] | 3
+Izvor/Porijeklo | Korisničke specifikacije
 
 ### Dinamika realizacije zahtjeva
+Inicijalna verzija softvera:
 
+Zahtjevi koji će biti implementirani u inicijalnoj verziji softvera su:
+
+VB-1: Prikaz informacija o linijama i voznom redu
+VB-5: Validacija karata u autobusima
+VB-6: Upravljanje profilima
+VB-7: Praćenje autobusa
+Ovi zahtjevi su ključni za osnovnu funkcionalnost sustava i omogućavaju VaraždinBusovo upravljanje vozilma i prodajom karata.
+
+Buduće verzije softvera:
+
+Zahtjevi koji će biti implementirani u budućim verzijama softvera su:
+
+VB-2: Unos i ažuriranje podataka o voznom parku
+VB-3: Izrada izvješća o prodaji karata
+VB-4: Prikaz statističkih podataka o korištenju sustava
+VB-8: Upravljanje rasporeda rada vozača
+Ovi zahtjevi nadograđuju osnovnu funkcionalnost i pomažu u poboljšanju upravljanja, analize i optimizacije sustava.
 ## Nefunkcionalni zahtjevi
 ### Izgled softvera
 NFZ-1 – Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja.
