@@ -249,7 +249,7 @@ Izvor/Porijeklo | brr
 
 Identifikator | VB-6
 -|-
-Zahtjev | Upravljanje profilima
+Zahtjev | Upravljanje profilima 
 Obrazloženje | aaaaaaa
 Način provjere | aaaa
 Prioritet[1-5] | aaaa
@@ -272,17 +272,13 @@ Prioritet[1-5] | aaaa
 Izvor/Porijeklo | brr
 
 ### Dinamika realizacije zahtjeva
+
 ## Nefunkcionalni zahtjevi
 ### Izgled softvera
-NFZ-1 - 
+NFZ-1 – Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja.
 ### Upotrebljivost softvera
-NFZ-2 -
-### Performanse softvera
-NFZ-3 -
-### Izvođenje softvera i okruženje
-NFZ-4 -
-### Sigurnost i privatnost
-NFZ-5 -
+NFZ-2 - Sustav će imati mogućnost biti korišten i na engleskom jeziku
+
 ### Ostalo
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 ## Skice zaslona
