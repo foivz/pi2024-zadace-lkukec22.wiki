@@ -136,7 +136,7 @@ Novi sustav se mora integrirati s postojećim sustavima, kao što su sustav za p
 Razvoj sustava mora se provoditi uz korištenje odgovarajućeg pristupa, alata i praksi u programiranju, modeliranju i testiranju. Sustav mora ispunjavati relevantne standarde za pouzdanost softvera.
 
 ### Pretpostavke i ovisnosti
-Važno je da VaraždinBus prati promjene u potražnji, infrastrukturi, regulisanju i tehnologiji i da se prema tome prilagođava. To može uključivati promjenu linija autobusa, dodavanje novih linija ili ukidanje linija koje više nisu potrebne.
+Važno je da VaraždinBus prati promjene u potražnji, infrastrukturi, reguliranju i tehnologiji i da se prema tome prilagođava. To može uključivati promjenu linija autobusa, dodavanje novih linija ili ukidanje linija koje više nisu potrebne.
 
 VaraždinBus bi trebao redovito informirati putnike o promjenama u linijama i vremenu polaska autobusa. To se može učiniti kroz web stranicu, oglase na autobusnim stanicama i u autobusu.
 Osim promjena u linijama, moguće je da se promijeni i vrijeme polaska autobusa. 
@@ -150,7 +150,7 @@ Identifikator | VB-1
 -|-
 Zahtjev | Sustav će omogućiti prikaz informacija o linijama i voznom redu
 Obrazloženje | zaposlenici VaraždinBusa trebaju imati jasan i lak pristup informacijama o linijama i voznom redu.
-Način provjere | Provjeriti da li su informacije javno dostupne na stranici. Potrebno je provjeriti da li su informacije točne i da su čitljive.
+Način provjere | Provjeriti jesu li informacije javno dostupne na stranici. Potrebno je provjeriti da li su informacije točne i da su čitljive.
 Prioritet[1-5] | 1
 Izvor/Porijeklo | Korisničke specifikacije
 
@@ -173,7 +173,7 @@ Izvor/Porijeklo | Korisničke specifikacije
 Identifikator | VB-4
 -|-
 Zahtjev | Prikaz statističkih podataka o korištenju sustava
-Obrazloženje | Sustav će omogućiti prikaz statističkih podataka o broju putnika, broju prodanih karata, koje linije se najviše koriste te koji vremenski periodi imaju najveću gužvu.
+Obrazloženje | Sustav će omogućiti prikaz statističkih podataka o broju putnika, broju prodanih karata, koje linije se najviše koriste te koji periodi imaju najveću gužvu.
 Način provjere | Provjeriti točnost prikaza podataka
 Prioritet[1-5] | 3
 Izvor/Porijeklo | Korisničke specifikacije
@@ -221,7 +221,7 @@ Zahtjevi koji će biti implementirani u inicijalnoj verziji softvera su:
 * VB-4: Prikaz statističkih podataka o korištenju sustava
 * VB-6: Upravljanje profilima
 
-Ovi zahtjevi su ključni za osnovnu funkcionalnost sustava i omogućavaju VaraždinBusovo upravljanje vozilma i prodajom karata.
+Ovi zahtjevi su ključni za osnovnu funkcionalnost sustava i omogućavaju VaraždinBus-ovo upravljanje vozilima i prodajom karata.
 
 Buduće verzije softvera:
 
