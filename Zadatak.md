@@ -16,7 +16,7 @@ Ciljana skupina:
 
 * Menadžeri: upravitelji i vlasnici projekta koji će upravljati izradom rješenja.
 * Dizajneri i programeri: inženjeri i programeri koji trebaju osmisliti i implementirati te testirati softversko rješenje.
-* Putnici: stanovnici koji će koristiti gradski prijevoz.
+
 
 ### Opseg
 Problemska dilema je da se trenutno poslovanje gradskog prijevoza vodi "na papiru". Zbog toga je trenutni gradski prijevoz neefikasan, netočan i često se javljaju zaostaci ,a stanovnici ne znaju trenutno stanje autobusa.
@@ -149,7 +149,7 @@ Nema potrebe za elaboracijom dodatnih aspekata
 Identifikator | VB-1
 -|-
 Zahtjev | Sustav će omogućiti prikaz informacija o linijama i voznom redu
-Obrazloženje | zaposlenici VaraždinBusa trebaju imati jasan i lak pristup informacijama o linijama i voznom redu.
+Obrazloženje | Zaposlenici VaraždinBusa trebaju imati jasan i lak pristup informacijama o linijama i voznom redu.
 Način provjere | Provjeriti jesu li informacije javno dostupne na stranici. Potrebno je provjeriti da li su informacije točne i da su čitljive.
 Prioritet[1-5] | 1
 Izvor/Porijeklo | Korisničke specifikacije
@@ -197,7 +197,7 @@ Izvor/Porijeklo | Korisničke specifikacije
 Identifikator | VB-7
 -|-
 Zahtjev | Praćenja autobusa
-Obrazloženje |  Sustav će pratiti lokaciju autobusa u realnom vremenu koristeći GPS prijemnike. Informacije o lokaciji će biti dostupne zaposlenicima u administraciji
+Obrazloženje |  Sustav će pratiti lokaciju autobusa u realnom vremenu koristeći GPS prijemnike. Informacije o lokaciji će biti dostupne zaposlenicima u administraciji.
 Način provjere | Provjeriti točnost i ažurnost informacija o lokaciji autobusa.
 Prioritet[1-5] | 2
 Izvor/Porijeklo | Korisničke specifikacije
