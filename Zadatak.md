@@ -150,7 +150,7 @@ Identifikator | VB-1
 -|-
 Zahtjev | Sustav će omogućiti prikaz informacija o linijama i voznom redu
 Obrazloženje | Zaposlenici VaraždinBusa trebaju imati jasan i lak pristup informacijama o linijama i voznom redu.
-Način provjere | Provjeriti jesu li informacije javno dostupne na stranici. Potrebno je provjeriti da li su informacije točne i da su čitljive.
+Način provjere | Provjeriti jesu li informacije dostupne u sustavu. Potrebno je provjeriti da li su informacije točne i da su čitljive. Provjeriti da li je moguće ažurirati podatke te da li se ispravno nakon pokazuju.
 Prioritet[1-5] | 1
 Izvor/Porijeklo | Korisničke specifikacije
 
