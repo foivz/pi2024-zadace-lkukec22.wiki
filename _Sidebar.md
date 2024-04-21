@@ -20,5 +20,5 @@
 * [Upotrebljivost softvera](https://github.com/foivz/pi2024-zadace-lkukec22/wiki/Zadatak#upotrebljivost-softvera)
 * [Ostalo](https://github.com/foivz/pi2024-zadace-lkukec22/wiki/Zadatak#ostalo-1)
 5. [Skice zaslona](https://github.com/foivz/pi2024-zadace-lkukec22/wiki/Zadatak#skice-zaslona)
-5. [Skice zaslona](https://github.com/foivz/pi2024-zadace-lkukec22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-Vara%C5%BEdinBus)
+5. [Specifikacija dizajna programskog proizvoda VaraždinBus](https://github.com/foivz/pi2024-zadace-lkukec22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-Vara%C5%BEdinBus)
 
